@@ -1,0 +1,23 @@
+{
+  "id": "android-bridge",
+  "name": "Android Bridge",
+  "description": "Control Android devices over ADB. Supports screenshots, taps, text input, shell commands, and app management.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "adbPath": {
+        "type": "string",
+        "description": "Path to the adb binary. Defaults to 'adb' (must be on PATH)."
+      },
+      "defaultDevice": {
+        "type": "string",
+        "description": "Default device serial to use when multiple devices are connected (e.g. 'emulator-5554')."
+      },
+      "allowShell": {
+        "type": "boolean",
+        "description": "Allow /adb shell <cmd> for arbitrary shell execution. Defaults to false (must be explicitly enabled)."
+      }
+    }
+  }
+}
